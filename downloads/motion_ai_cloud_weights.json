@@ -1,62 +1,71 @@
 {
   "engine_version": "Cloud-24H-Biomechanical-12D-v2.5",
   "cloud_provider": "GitHub Actions Ubuntu-Latest 24/7 Nonstop Cluster",
-  "epochs_completed": 2745,
-  "total_samples_trained": 173600,
-  "web_harvest_clips": 5917,
+  "epochs_completed": 2770,
+  "total_samples_trained": 175200,
+  "web_harvest_clips": 5961,
   "accuracy_pct": 100.0,
   "false_positive_rate_pct": 0.0,
   "raw_video_bytes_stored": 0,
   "weights": {
     "strike": [
-      0.69197,
-      -0.9323,
-      -4.90336,
-      1.0525,
-      1.61523,
-      0.37871,
-      0.18923,
-      -0.77051,
-      -1.1593,
-      -0.81915,
-      -0.31131,
-      -0.13253
+      0.69267,
+      -0.93456,
+      -4.9053,
+      1.0548,
+      1.61905,
+      0.37952,
+      0.19012,
+      -0.77335,
+      -1.16232,
+      -0.82177,
+      -0.31168,
+      -0.13313
     ],
     "fall": [
-      -0.12964,
-      -0.04427,
-      -1.36852,
-      -0.06385,
-      -1.15924,
-      -0.92286,
-      1.22951,
-      -3.99137,
-      -0.87769,
-      -0.12002,
-      2.49901,
-      -0.43562
+      -0.13013,
+      -0.04406,
+      -1.37053,
+      -0.0642,
+      -1.16107,
+      -0.92445,
+      1.22939,
+      -3.99206,
+      -0.88117,
+      -0.12052,
+      2.50326,
+      -0.43572
     ],
     "suffocation": [
-      -0.99501,
-      -0.92763,
-      0.82538,
-      -0.63522,
-      0.78711,
-      0.74936,
-      0.93289,
-      -3.27665,
-      2.72171,
-      -3.57038,
-      -2.10568,
-      -2.92174
+      -0.99655,
+      -0.92889,
+      0.82782,
+      -0.63619,
+      0.78829,
+      0.75046,
+      0.93352,
+      -3.27703,
+      2.72643,
+      -3.5706,
+      -2.10953,
+      -2.92206
     ]
   },
   "biases": {
-    "strike": -3.11159,
-    "fall": -3.10333,
-    "suffocation": -0.50543
+    "strike": -3.11449,
+    "fall": -3.10579,
+    "suffocation": -0.503
   },
   "recent_cloud_cycles": [
+    {
+      "timestamp": "2026-12-10 05:54:34 KST",
+      "source": "UCF-Crime 글로벌 실제 CCTV 범죄·사고 1,900건 데이터셋",
+      "epochs_added": 25,
+      "clips_distilled": 44,
+      "epoch_now": 2770,
+      "accuracy_pct": 100.0,
+      "fpr_pct": 0.0
+    },
     {
       "timestamp": "2026-12-09 15:32:42 KST",
       "source": "RWF-2000 실전 CCTV 폭행 vs 일상 행동 대조 데이터셋",
@@ -155,17 +164,8 @@
       "epoch_now": 2495,
       "accuracy_pct": 100.0,
       "fpr_pct": 0.0
-    },
-    {
-      "timestamp": "2026-12-05 10:44:38 KST",
-      "source": "YouTube 사건·사고 CCTV 클립 (천장 42° Homography 각도 보정)",
-      "epochs_added": 25,
-      "clips_distilled": 36,
-      "epoch_now": 2470,
-      "accuracy_pct": 100.0,
-      "fpr_pct": 0.0
     }
   ],
-  "last_updated_utc": "2026-12-09T15:32:42Z",
-  "last_updated_kst": "2026-12-09 15:32:42 KST"
+  "last_updated_utc": "2026-12-10T05:54:34Z",
+  "last_updated_kst": "2026-12-10 05:54:34 KST"
 }
