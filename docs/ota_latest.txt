@@ -1,1 +1,1 @@
-40|28.0.0-KO|https://zespy2614-jpg.github.io/korea-spart-24h-cloud/Antigravity_Remote_Pro_v40_KO.apk|1. [PC 고정된 대화 전체 삭제 및 0개 연동 완전 해결] PC에서 고정된 대화를 모두 해제·삭제하면 리모트 앱에서도 즉시 함께 지워지고, 이후 새로 고정하거나 해제할 때도 실시간 1:1 연동  2. [최종 답변 완료 1회 정확 알림 · 배터리 절전 · 3중 알림 복구 100% 유지]
+41|28.1.0-KO|https://zespy2614-jpg.github.io/korea-spart-24h-cloud/Antigravity_Remote_Pro_v41_KO.apk|1. [작업 중 화면 가볍게] AI가 작업 중일 때 글자 빛 효과를 은은한 깜빡임으로 바꿔 화면이 훨씬 가볍게 움직입니다  2. [오류 수정] 화면 오류 2건과 오래 켜 두면 메모리가 쌓이던 문제를 고치고, 번역 저장이 너무 많아지면 자동으로 정리합니다
