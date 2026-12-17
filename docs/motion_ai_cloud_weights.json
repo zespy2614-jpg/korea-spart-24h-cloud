@@ -1,62 +1,71 @@
 {
   "engine_version": "Cloud-24H-Biomechanical-12D-v2.5",
   "cloud_provider": "GitHub Actions Ubuntu-Latest 24/7 Nonstop Cluster",
-  "epochs_completed": 3120,
-  "total_samples_trained": 197600,
-  "web_harvest_clips": 6576,
+  "epochs_completed": 3145,
+  "total_samples_trained": 199200,
+  "web_harvest_clips": 6629,
   "accuracy_pct": 100.0,
   "false_positive_rate_pct": 0.0,
   "raw_video_bytes_stored": 0,
   "weights": {
     "strike": [
-      0.70666,
-      -0.96357,
-      -4.9307,
-      1.08869,
-      1.66995,
-      0.38824,
-      0.19994,
-      -0.80863,
-      -1.20083,
-      -0.85511,
-      -0.31629,
-      -0.13929
+      0.70733,
+      -0.96543,
+      -4.93237,
+      1.09069,
+      1.67317,
+      0.38887,
+      0.20061,
+      -0.81098,
+      -1.20349,
+      -0.85744,
+      -0.31664,
+      -0.13967
     ],
     "fall": [
-      -0.13662,
-      -0.04198,
-      -1.39501,
-      -0.06747,
-      -1.18491,
-      -0.94486,
-      1.22841,
-      -4.00038,
-      -0.9248,
-      -0.12597,
-      2.56069,
-      -0.43653
+      -0.13705,
+      -0.04183,
+      -1.39656,
+      -0.06771,
+      -1.18651,
+      -0.9462,
+      1.22839,
+      -4.0009,
+      -0.92764,
+      -0.12632,
+      2.56457,
+      -0.43662
     ],
     "suffocation": [
-      -1.01909,
-      -0.94636,
-      0.85371,
-      -0.6499,
-      0.80407,
-      0.76534,
-      0.93947,
-      -3.28199,
-      2.77432,
-      -3.5743,
-      -2.16254,
-      -2.92726
+      -1.02073,
+      -0.94761,
+      0.85519,
+      -0.65089,
+      0.80508,
+      0.76629,
+      0.93974,
+      -3.2824,
+      2.77703,
+      -3.57464,
+      -2.16617,
+      -2.92758
     ]
   },
   "biases": {
-    "strike": -3.1506,
-    "fall": -3.13628,
-    "suffocation": -0.47842
+    "strike": -3.1531,
+    "fall": -3.1383,
+    "suffocation": -0.47705
   },
   "recent_cloud_cycles": [
+    {
+      "timestamp": "2026-12-17 20:53:18 KST",
+      "source": "YouTube 사건·사고 CCTV 클립 (천장 42° Homography 각도 보정)",
+      "epochs_added": 25,
+      "clips_distilled": 53,
+      "epoch_now": 3145,
+      "accuracy_pct": 100.0,
+      "fpr_pct": 0.0
+    },
     {
       "timestamp": "2026-12-17 16:37:27 KST",
       "source": "YouTube 사건·사고 CCTV 클립 (천장 42° Homography 각도 보정)",
@@ -155,17 +164,8 @@
       "epoch_now": 2870,
       "accuracy_pct": 100.0,
       "fpr_pct": 0.0
-    },
-    {
-      "timestamp": "2026-12-12 04:38:32 KST",
-      "source": "한국 AI-Hub 요양원·어린이집·매장 이상행동 CCTV 스켈레톤 스트림",
-      "epochs_added": 25,
-      "clips_distilled": 37,
-      "epoch_now": 2845,
-      "accuracy_pct": 100.0,
-      "fpr_pct": 0.0
     }
   ],
-  "last_updated_utc": "2026-12-17T16:37:27Z",
-  "last_updated_kst": "2026-12-17 16:37:27 KST"
+  "last_updated_utc": "2026-12-17T20:53:18Z",
+  "last_updated_kst": "2026-12-17 20:53:18 KST"
 }
